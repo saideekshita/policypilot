@@ -1,0 +1,5 @@
+
+# PolicyPilot: keep secrets and local files out of GitHub
+.streamlit/secrets.toml
+.env
+venv/
